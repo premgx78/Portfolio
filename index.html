@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prem — Developer & CS Student</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<!-- Fallback for Clash Display -->
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oxanium:wght@300;400;500;600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <canvas id="loader-canvas"></canvas>
+  <div class="loader-content">
+    <div class="loader-name">
+      <span class="l-bracket">&lt;</span>
+      <span class="l-text">PREM</span>
+      <span class="l-bracket">/&gt;</span>
+    </div>
+    <div class="loader-line-wrap">
+      <div class="loader-track">
+        <div class="loader-fill" id="loader-fill"></div>
+      </div>
+      <span class="loader-pct" id="loader-pct">0%</span>
+    </div>
+    <div class="loader-status" id="loader-status">Initializing...</div>
+  </div>
+</div>
+
+<!-- SITE -->
+<div id="site" style="display:none;">
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#home" class="nav-brand">&lt; PG / &gt;</a>
+    <ul class="nav-menu">
+      <li><a href="#home" class="nl active">Home</a></li>
+      <li><a href="#about" class="nl">About</a></li>
+      <li><a href="#skills" class="nl">Skills</a></li>
+      <li><a href="#projects" class="nl">Projects</a></li>
+      <li><a href="#contact" class="nl">Contact</a></li>
+    </ul>
+    <a href="mailto:premgx78@gmail.com" class="nav-hire">Hire Me</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home" class="mm-link">Home</a></li>
+      <li><a href="#about" class="mm-link">About</a></li>
+      <li><a href="#skills" class="mm-link">Skills</a></li>
+      <li><a href="#projects" class="mm-link">Projects</a></li>
+      <li><a href="#contact" class="mm-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <div class="home-bg">
+      <div class="hb-circle c1"></div>
+      <div class="hb-circle c2"></div>
+      <div class="hb-grid"></div>
+    </div>
+    <div class="home-inner">
+      <div class="home-left">
+        <div class="greeting-tag">
+          <span class="gt-dot"></span>
+          <span class="gt-text">// Hello, World!</span>
+        </div>
+        <h1 class="home-title">
+          <span class="ht-line">I'm <em>Prem</em></span>
+          <span class="ht-line typed-wrap">
+            <span class="typed-prefix">I </span>
+            <span class="typed-text" id="typed"></span>
+            <span class="typed-cursor">|</span>
+          </span>
+        </h1>
+        <p class="home-bio">
+          Computer Engineering student passionate about technology & innovation.
+          Building mobile apps with Flutter, exploring Data Science &amp; Machine Learning —
+          turning ideas into real-world applications.
+        </p>
+        <div class="home-tags">
+          <span>📱 Flutter</span>
+          <span>📊 Data Science</span>
+          <span>🤖 ML</span>
+          <span>📍 Nepal</span>
+        </div>
+        <div class="home-cta">
+          <a href="#projects" class="btn-cta">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-outline">Get In Touch</a>
+        </div>
+        <div class="home-social">
+          <a href="https://github.com/premgx78" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://facebook.com/sin.ch.an.487328" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://instagram.com/prem78_" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:premgx78@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="home-right">
+        <div class="avatar-card">
+          <div class="avatar-ring r1"></div>
+          <div class="avatar-ring r2"></div>
+          <div class="avatar-core">
+            <span class="avatar-init">PG</span>
+          </div>
+          <div class="avatar-orbit">
+            <div class="ao-item ao1" title="Flutter"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div class="ao-item ao2" title="Python"><i class="fa-brands fa-python"></i></div>
+            <div class="ao-item ao3" title="Data"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="ao-item ao4" title="Web"><i class="fa-solid fa-globe"></i></div>
+          </div>
+          <div class="avatar-badge ab1">
+            <span class="ab-val">3+</span>
+            <span class="ab-lbl">Projects</span>
+          </div>
+          <div class="avatar-badge ab2">
+            <span class="ab-val">CS</span>
+            <span class="ab-lbl">Student</span>
+          </div>
+        </div>
+        <div class="stats-row">
+          <div class="stat-chip">
+            <i class="fa-brands fa-github"></i>
+            <span>Open Source</span>
+          </div>
+          <div class="stat-chip">
+            <i class="fa-solid fa-fire"></i>
+            <span>Active Builder</span>
+          </div>
+          <div class="stat-chip">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Comp. Eng.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="si-mouse"><div class="si-dot"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">01 / About</span>
+        <h2 class="sec-title">Who Am <span class="c-accent">I</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-card" data-reveal="left">
+            <div class="ac-header">
+              <div class="ac-avatar">PG</div>
+              <div>
+                <h3>Prem</h3>
+                <p>Computer Engineering Student</p>
+              </div>
+            </div>
+            <div class="ac-info">
+              <div class="aci-row">
+                <span class="aci-key"><i class="fa-solid fa-location-dot"></i> Location</span>
+                <span class="aci-val">Nepal</span>
+              </div>
+              <div class="aci-row">
+                <span class="aci-key"><i class="fa-solid fa-graduation-cap"></i> Degree</span>
+                <span class="aci-val">B.E. Computer Engineering</span>
+              </div>
+              <div class="aci-row">
+                <span class="aci-key"><i class="fa-solid fa-briefcase"></i> Status</span>
+                <span class="aci-val open">Open to Opportunities</span>
+              </div>
+              <div class="aci-row">
+                <span class="aci-key"><i class="fa-solid fa-code"></i> Focus</span>
+                <span class="aci-val">Flutter &amp; Data Science</span>
+              </div>
+            </div>
+            <div class="ac-links">
+              <a href="https://github.com/premgx78" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="mailto:premgx78@gmail.com"><i class="fa-regular fa-envelope"></i> Email</a>
+            </div>
+          </div>
+        </div>
+        <div class="about-right" data-reveal="right">
+          <p class="about-lead">Hi! I'm <strong>Prem</strong>, a passionate Computer Engineering student fascinated by technology and innovation.</p>
+          <p>I'm currently building projects using <strong>Flutter</strong> and diving deep into <strong>Data Science</strong> and <strong>Machine Learning</strong>. I love the process of turning abstract ideas into real, working applications.</p>
+          <p>My journey spans mobile app development, web development, and data-driven problem solving. I believe in continuous learning and enjoy tackling challenges that push the boundaries of my knowledge.</p>
+          <p>Currently learning <strong>Java</strong>, the <strong>MERN Stack</strong>, and advancing my skills in <strong>Machine Learning</strong> and <strong>Data Structures & Algorithms</strong>.</p>
+          <div class="learning-now">
+            <span class="ln-tag">🔥 Currently Learning</span>
+            <div class="ln-items">
+              <span>Java</span>
+              <span>MERN Stack</span>
+              <span>Machine Learning</span>
+              <span>DSA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills section-pad">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">02 / Skills</span>
+        <h2 class="sec-title">Tech <span class="c-accent">Stack</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-group" data-reveal="up">
+          <div class="sg-header">
+            <i class="fa-solid fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="sg-items">
+            <div class="si-item"><span class="si-icon">C</span><span>C</span><div class="si-bar"><div style="width:75%"></div></div></div>
+            <div class="si-item"><span class="si-icon">C++</span><span>C++</span><div class="si-bar"><div style="width:70%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🐍</span><span>Python</span><div class="si-bar"><div style="width:80%"></div></div></div>
+            <div class="si-item"><span class="si-icon">Dart</span><span>Dart</span><div class="si-bar"><div style="width:75%"></div></div></div>
+            <div class="si-item"><span class="si-icon">JS</span><span>JavaScript</span><div class="si-bar"><div style="width:65%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal="up" style="--delay:0.1s">
+          <div class="sg-header">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Frameworks & Tools</h3>
+          </div>
+          <div class="sg-items">
+            <div class="si-item"><span class="si-icon">🐦</span><span>Flutter</span><div class="si-bar"><div style="width:78%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🔥</span><span>Firebase</span><div class="si-bar"><div style="width:70%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🌐</span><span>HTML/CSS</span><div class="si-bar"><div style="width:82%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🎨</span><span>Figma</span><div class="si-bar"><div style="width:65%"></div></div></div>
+            <div class="si-item"><span class="si-icon">⚡</span><span>Git & GitHub</span><div class="si-bar"><div style="width:72%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal="up" style="--delay:0.2s">
+          <div class="sg-header">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Data Science</h3>
+          </div>
+          <div class="sg-items">
+            <div class="si-item"><span class="si-icon">🐼</span><span>Pandas</span><div class="si-bar"><div style="width:70%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🔢</span><span>NumPy</span><div class="si-bar"><div style="width:72%"></div></div></div>
+            <div class="si-item"><span class="si-icon">📊</span><span>Matplotlib</span><div class="si-bar"><div style="width:65%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🔬</span><span>SciPy</span><div class="si-bar"><div style="width:60%"></div></div></div>
+            <div class="si-item"><span class="si-icon">🐍</span><span>Anaconda</span><div class="si-bar"><div style="width:68%"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects section-pad">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">03 / Projects</span>
+        <h2 class="sec-title">Featured <span class="c-accent">Work</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="proj-card featured" data-reveal="up">
+          <div class="pc-glow"></div>
+          <div class="pc-top">
+            <div class="pc-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <div class="pc-links-top">
+              <a href="https://github.com/premgx78/shopping-app" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="pc-badge">Featured</div>
+          <h3>Shopping App</h3>
+          <p>A modern e-commerce mobile application built with Flutter & Dart. Features Firebase Authentication, real-time database, product listing, cart system, and clean UI design.</p>
+          <div class="pc-tech">
+            <span>Flutter</span>
+            <span>Dart</span>
+            <span>Firebase</span>
+            <span>Auth</span>
+          </div>
+          <a href="https://github.com/premgx78/shopping-app" target="_blank" class="pc-cta">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="proj-card" data-reveal="up" style="--delay:0.1s">
+          <div class="pc-glow"></div>
+          <div class="pc-top">
+            <div class="pc-icon"><i class="fa-solid fa-calculator"></i></div>
+            <div class="pc-links-top">
+              <a href="https://github.com/premgx78/calculator" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Calculator Web App</h3>
+          <p>Simple and responsive calculator using HTML, CSS & JavaScript. Lightweight design focused on clean UI and smooth functionality.</p>
+          <div class="pc-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <a href="https://github.com/premgx78/calculator" target="_blank" class="pc-cta">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="proj-card" data-reveal="up" style="--delay:0.2s">
+          <div class="pc-glow"></div>
+          <div class="pc-top">
+            <div class="pc-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+            <div class="pc-links-top">
+              <a href="https://github.com/premgx78/currency-converter" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Currency Converter</h3>
+          <p>Converts currencies using real-time exchange rates. Built as a web app with HTML, CSS, and JS — clean interface with live API data.</p>
+          <div class="pc-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+            <span>API</span>
+          </div>
+          <a href="https://github.com/premgx78/currency-converter" target="_blank" class="pc-cta">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="proj-card wip" data-reveal="up" style="--delay:0.3s">
+          <div class="pc-glow"></div>
+          <div class="pc-top">
+            <div class="pc-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <div class="pc-links-top">
+              <span class="wip-label">In Progress</span>
+            </div>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>Personal portfolio to showcase skills, projects, and journey as a developer. Designed using HTML, CSS, and JavaScript with a fully responsive layout.</p>
+          <div class="pc-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <span class="pc-cta disabled"><i class="fa-solid fa-hammer"></i> Work In Progress</span>
+        </div>
+
+      </div>
+
+      <div class="github-banner" data-reveal="up">
+        <i class="fa-brands fa-github"></i>
+        <div>
+          <p>More projects on GitHub</p>
+          <span>Explore all my open source work and experiments</span>
+        </div>
+        <a href="https://github.com/premgx78" target="_blank">Visit GitHub <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section-pad">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">04 / Contact</span>
+        <h2 class="sec-title">Get In <span class="c-accent">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left" data-reveal="left">
+          <p class="contact-lead">I'm always open to new opportunities, collaborations, and interesting conversations. Whether it's a project idea or just a chat about tech — reach out!</p>
+          <div class="contact-cards">
+            <a href="mailto:premgx78@gmail.com" class="cc-item">
+              <div class="cc-icon"><i class="fa-regular fa-envelope"></i></div>
+              <div>
+                <span class="cc-label">Email</span>
+                <span class="cc-val">premgx78@gmail.com</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+            </a>
+            <a href="https://github.com/premgx78" target="_blank" class="cc-item">
+              <div class="cc-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <span class="cc-label">GitHub</span>
+                <span class="cc-val">github.com/premgx78</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+            </a>
+            <a href="https://instagram.com/prem78_" target="_blank" class="cc-item">
+              <div class="cc-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div>
+                <span class="cc-label">Instagram</span>
+                <span class="cc-val">@prem78_</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+            </a>
+            <a href="https://facebook.com/sin.ch.an.487328" target="_blank" class="cc-item">
+              <div class="cc-icon"><i class="fa-brands fa-facebook"></i></div>
+              <div>
+                <span class="cc-label">Facebook</span>
+                <span class="cc-val">Prem</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cc-arrow"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right" data-reveal="right">
+          <form id="contact-form">
+            <div class="cf-group">
+              <label>Name</label>
+              <input type="text" name="name" placeholder="Your name" required>
+            </div>
+            <div class="cf-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="cf-group">
+              <label>Subject</label>
+              <input type="text" name="subject" placeholder="What's this about?">
+            </div>
+            <div class="cf-group">
+              <label>Message</label>
+              <textarea name="message" rows="5" placeholder="Tell me more..." required></textarea>
+            </div>
+            <button type="submit" class="btn-cta full">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-brand">&lt; PG / &gt;</span>
+      <span class="footer-copy">© 2025 Prem. Built with ❤️ and lots of ☕</span>
+      <div class="footer-links">
+        <a href="https://github.com/premgx78" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://instagram.com/prem78_" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:premgx78@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- end site -->
+
+<script src="script.js"></script>
+</body>
+</html>
